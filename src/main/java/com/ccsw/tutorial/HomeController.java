@@ -1,4 +1,4 @@
 package com.ccsw.tutorial;
 
-public class HomeCont {
+public class HomeController {
 }
